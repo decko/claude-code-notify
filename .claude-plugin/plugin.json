@@ -1,0 +1,7 @@
+{
+  "name": "claude-code-notify",
+  "description": "Smart desktop notifications when Claude Code is waiting for input. Shows session name, last message, and tmux context. Focus-aware.",
+  "author": {
+    "name": "decko"
+  }
+}
