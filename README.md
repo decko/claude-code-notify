@@ -96,6 +96,18 @@ export CLAUDE_NOTIFY_URGENCY=normal
 | `/notify-help` | Show configuration and status |
 | `/notify-test` | Send a test notification |
 
+## Use Cases
+
+- **Multi-session development in tmux** — Running Claude in 3-4 tmux panes working on different tasks (tests, refactoring, docs). Get notified exactly when each session needs your attention, without constantly switching panes to check.
+
+- **Long-running operations** — Kick off a complex task (large codebase refactor, test suite run, dependency upgrade) and switch to other work. The notification tells you when Claude is done and what it said.
+
+- **Code review while Claude works** — Send Claude a task, switch to your browser to review a PR or read docs. The notification pops up when Claude needs your input, with enough context in the body to decide if it's urgent.
+
+- **Pair programming across projects** — Working on a primary project while Claude handles a side task in another session. The window index in the notification (`w:2`) tells you exactly which tmux window to jump to.
+
+- **Meeting multitasking** — Start a Claude task before a meeting, get a notification when it's done. Check it when the meeting ends.
+
 ## Focus Detection
 
 The plugin suppresses notifications when you're already looking at the Claude session:
